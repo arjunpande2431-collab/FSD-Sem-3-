@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            background-color:aliceblue;
+            border-radius:0.5rem;
+            color:black;
+            padding:1rem;
+            cursor:pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>DOMs Events</h1>
+    <button id="btn">Click</button>
+</body>
+<script>
+ const btn=document.querySelector("#btn")
+ console.log(btn)
+ btn.addEventListener("click",()=>{
+    alert("Button Clicked")
+ })
+</script>
+</html>
